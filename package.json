@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@forge/api": "8.4.0",
-    "@forge/bridge": "7.2.1",
+    "@forge/bridge": "7.5.1",
     "@forge/events": "3.0.9",
     "@forge/kvs": "2.1.1",
     "@forge/llm": "1.0.9",
